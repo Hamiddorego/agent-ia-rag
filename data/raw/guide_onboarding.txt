@@ -1,0 +1,15 @@
+GUIDE D'INTÉGRATION — NOUVEAUX COLLABORATEURS
+
+SEMAINE 1
+- Jour 1 : Accueil RH, remise du matériel, accès aux outils
+- Jour 2-3 : Formation aux processus internes
+- Jour 4-5 : Rencontre avec l'équipe et le manager
+
+SEMAINE 2-4
+- Prise en main des projets en cours
+- Formation aux outils métier (Jira, Confluence, Slack)
+- Point de suivi hebdomadaire avec le manager
+
+FIN DE PÉRIODE D'ESSAI (3 mois)
+- Entretien de bilan avec RH et manager
+- Validation ou renouvellement de la période d'essai
