@@ -4,7 +4,7 @@ import os
 load_dotenv()
 
 class Config:
-    EMBEDDING_PROVIDER = os.getenv("EMBEDDING_PROVIDER", "openai")
+    EMBEDDING_PROVIDER = "huggingface"
     OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
     EMBEDDING_MODEL_OPENAI = "text-embedding-3-small"
     EMBEDDING_MODEL_HF = "sentence-transformers/paraphrase-multilingual-mpnet-base-v2"
