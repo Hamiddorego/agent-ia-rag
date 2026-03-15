@@ -1,0 +1,23 @@
+Phase 1: Set up & architecture projet
+Définit le type de doc (fiches de poste, politiques RH, conventions collectives, onboarding docs)
+Créer la structure projet
+Installer les dépendances (fichier requirements.txt)
+Config les varaibles d'environnement (fichier .env)
+Crée aussi .gitignore pour ne jamais committer la clé API
+Créer le fichier de config central et configurer les logs
+
+Phase 2: Pipeline d'ingestion
+Préparer les docs test
+Créer le doc loader
+Créer le text splitter
+Créer le pipeline d'ingestion et tester
+
+Phase 3: Installer embeddings et FAISS
+Modèle embedding: hugging face local (gratuit, tourne offline sans API) et OpenAi (payant, mais solide)
+On part sur hugging face local
+Créer le embedding
+Créer le vector store FAISS
+Créer le pipeline d'indexation
+Tester le vector store
+
+Phase 4: 
