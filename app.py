@@ -193,7 +193,7 @@ def index():
 </head>
 <body>
     <header>
-        <h1>🤖 Agent IA RAG — RH</h1>
+        <h1>🤖 Agent IA RAG - RH</h1>
         <p>Système multi-agents de recherche documentaire RH</p>
         <div class="badges">
             <span class="badge">LangChain</span>
@@ -221,7 +221,7 @@ def index():
         <div id="messages"></div>
     </div>
 
-    <footer>Projet portfolio — Hamid DO REGO | Python · LangChain · FAISS · FastAPI</footer>
+    <footer>Projet portfolio - Hamid DO REGO | Python · LangChain · FAISS · FastAPI</footer>
 
     <script>
         function ask(el) {
