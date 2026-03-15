@@ -1,11 +1,20 @@
 from fastapi import FastAPI
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel
+from src.vectorstore.indexer import run_indexing
 from src.agents.orchestrator import Orchestrator
 from src.logger import logger
+from src.config import config
+from pathlib import Path
 import uvicorn
 
 app = FastAPI(title="Agent IA RAG — RH", version="1.0.0")
+
+# Indexation au démarrage si l'index n'existe pas
+if not Path(config.FAISS_INDEX_PATH).exists():
+    logger.info("Index FAISS absent — indexation au démarrage...")
+    run_indexing()
+
 orchestrator = Orchestrator()
 
 
