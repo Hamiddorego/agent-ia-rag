@@ -1,3 +1,13 @@
+---
+title: Agent IA RAG RH
+emoji: 🤖
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_file: app.py
+pinned: false
+---
+
 # Agent IA RAG — Recherche Documentaire RH
 
 Système multi-agents de recherche documentaire RH basé sur RAG (Retrieval-Augmented Generation),
