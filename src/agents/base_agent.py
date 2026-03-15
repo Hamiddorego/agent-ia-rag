@@ -1,6 +1,7 @@
 from langchain_core.documents import Document
 from src.vectorstore.store import search
 from src.prompts.templates import AGENT_PROMPT
+from src.llm.mistral import generate_response
 from src.logger import logger
 
 
@@ -27,11 +28,13 @@ class BaseAgent:
             return {
                 "agent": self.name,
                 "query": query,
-                "response": "Je n'ai pas trouvé d'information pertinente.",
+                "response": "Je n'ai pas trouvé d'information pertinente dans les documents RH.",
                 "chunks_count": 0
             }
 
         context = self.format_context(docs)
+
+        # Construction du prompt
         prompt = AGENT_PROMPT.format(
             role=self.role,
             context=context,
@@ -39,9 +42,12 @@ class BaseAgent:
             question=query
         )
 
+        # Génération de la réponse via Mistral
+        response = generate_response(prompt)
+
         return {
             "agent": self.name,
             "query": query,
-            "response": prompt,
+            "response": response,
             "chunks_count": len(docs)
         }
