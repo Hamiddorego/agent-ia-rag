@@ -20,4 +20,15 @@ Créer le vector store FAISS
 Créer le pipeline d'indexation
 Tester le vector store
 
-Phase 4: 
+Phase 4: Multi-Agents (Router + 3 agents + Memory)
+Créer les prompt templates
+Créer les agents spécialisé (policy agent, onboarding agent, search agent)
+Créer le router
+Créer la memory
+Créer l'orchestrateur principal
+Créer un fichier test et tester
+
+Phase 5: Pipeline complet, logs et tests final
+Ajouter les logs
+Créer le pipeline complet
+Tests final

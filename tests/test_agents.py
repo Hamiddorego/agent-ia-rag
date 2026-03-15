@@ -19,8 +19,11 @@ def test_router_search():
 def test_policy_agent_runs():
     agent = PolicyAgent()
     result = agent.run("Combien de RTT par an ?")
-    assert isinstance(result, str)
-    assert len(result) > 0
+    # run() retourne maintenant un dict
+    assert isinstance(result, dict)
+    assert "response" in result
+    assert "chunks_count" in result
+    assert result["chunks_count"] > 0
 
 
 def test_memory_manager():
