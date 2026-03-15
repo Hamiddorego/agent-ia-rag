@@ -221,7 +221,7 @@ def index():
         <div id="messages"></div>
     </div>
 
-    <footer>Projet portfolio — Master LIORA | Python · LangChain · FAISS · FastAPI</footer>
+    <footer>Projet portfolio — Hamid DO REGO | Python · LangChain · FAISS · FastAPI</footer>
 
     <script>
         function ask(el) {
