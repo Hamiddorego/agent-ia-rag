@@ -1,7 +1,7 @@
 from langchain_core.documents import Document
 from src.vectorstore.store import search
 from src.prompts.templates import AGENT_PROMPT
-from src.llm.mistral import generate_response
+from src.llm.llm_client import generate_response
 from src.logger import logger
 
 
