@@ -32,3 +32,7 @@ Phase 5: Pipeline complet, logs et tests final
 Ajouter les logs
 Créer le pipeline complet
 Tests final
+
+Amélioration
+Utiliser un vrai LLM pou return une vrai réponse en français
+Modèle gratuit sur Hf: le meta-llama/Meta-Llama-3-8B-Instruct
